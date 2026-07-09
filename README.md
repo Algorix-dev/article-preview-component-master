@@ -20,7 +20,7 @@ This project recreates the Article Preview Component design provided by Frontend
 
 ## 🚀 Live Demo
 
-* **Live Site:** [*https://algorix-challenge-four.vercel.app*](https://algorix-challenge-four.vercel.app)
+* **Live Site:** [*https://algorix-challenge-five.vercel.app*](https://algorix-challenge-five.vercel.app)
 * **GitHub Repository:** https://github.com/Algorix-dev/article-preview-component-master
 
 ## 🎯 What I Learned
