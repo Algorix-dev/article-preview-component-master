@@ -1,0 +1,97 @@
+:root {
+  --bgColor: rgba(158, 175, 194, 0.4);
+  --cardColor: #ecf2f8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Manrope", sans-serif;
+  font-size: 14px;
+  background-color: var(--bgColor);
+}
+
+.container {
+  display: flex;
+  height: 220px;
+  width: 650px;
+}
+
+.con-img{
+  width:50%;
+  border-radius: 8px 0px 0px 8px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+  padding: 20px;
+  background-color: var(--cardColor);
+  border-radius: 0px 8px 8px 0px;
+}
+
+.content h3 {
+  font-weight: 600;
+  margin-bottom: 10px;
+  opacity:0.8;
+}
+
+.content p {
+  opacity: 0.7;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.left-side img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50px;
+}
+
+.author-info {
+  display: flex;
+  gap: 120px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.left-side {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.author-content {
+  display: flex;
+  flex-direction: column;
+  line-height: 12px;
+}
+
+.author-content h3 {
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.author-content p{
+   font-size: 12px;
+  font-weight:500;
+  opacity: 0.5;
+}
+
+.icon {
+  width: 25px;
+  height: 25px;
+  padding: 5px;
+  background-color: var(--bgColor);
+  border-radius: 50%;
+}
